@@ -165,4 +165,4 @@ The saved model (`model.pkl`) was trained with **scikit-learn 1.7.2** and **NumP
 
 ## Tech stack
 
-Python, pandas, NumPy, scikit-learn, XGBoost, SHAP, Streamlit, Altair, joblib.
+Python, pandas, NumPy, scikit-learn, XGBoost, SHAP, Streamlit, joblib.
