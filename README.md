@@ -137,11 +137,11 @@ The saved model (`model.pkl`) was trained with **scikit-learn 1.7.2** and **NumP
 ```
 .
 ├── Loan Default Risk with Cost-Sensitive Approval Policy.ipynb   # full analysis and modelling
-├── deployment/
-│   ├── app.py              # Streamlit app (simple)
-│   ├── app_wow.py          # Streamlit app (extended)
-│   ├── model.pkl           # trained pipeline (preprocessing + XGBoost)
-│   ├── model_meta.json     # cutoff, default values, cost curve
+├── Deployment/
+│   ├── .streamlit/config.toml  # app theme
+│   ├── app.py                  # Streamlit app
+│   ├── model.pkl               # trained pipeline (preprocessing + XGBoost)
+│   ├── model_meta.json         # cutoff, default values, cost curve
 │   └── requirements.txt
 └── README.md
 ```
